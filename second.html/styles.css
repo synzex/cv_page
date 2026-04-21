@@ -1,0 +1,80 @@
+body {
+    background-color: #a1d0b7;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.header {
+    text-align: center;
+}
+main {
+    border: 1px  solid darkgray;
+    text-align: center;
+}
+.skills ol{
+    list-style-type: none;
+
+}
+.separator {
+    width: 50%;
+    height: 3px;
+    background-color: #cfcd9f;
+}
+.video iframe {
+    width: 800px;
+    height: 500px;
+}
+.Developers ol{
+    list-style-type: none;
+}
+
+.ed_table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+.ed_table th,
+.ed_table td {
+    border: 1px solid black;
+    padding: 10px;
+}
+.quote {
+    font-size: 32px;
+}
+
+.form_control{
+    width: 100%;
+
+
+}
+.form {
+    width:600px;
+    margin: 0 auto;
+
+}
+.form_submit {
+    display: block;
+    margin: 0 auto;
+}
+.form_control {
+    width: 100%;
+}
+.control--text {
+    width:50%;
+
+}
+footer {
+    height: 100px;
+    text-align: center;
+    background-color: antiquewhite;
+}
+
+.avatar {
+    width: 300px;
+    height: 300px;
+}
+.header_title {
+    font-size: 28px;
+}
+.header_suntitle {
+    color:rgb(143, 151, 194)
+}
+
